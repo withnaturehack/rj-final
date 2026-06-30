@@ -1,0 +1,43 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// --- Light Theme Colors ---
+val LightBg = Color(0xFFF2E8D0)
+val LightBgAlt = Color(0xFFEAE0C4)
+val LightCardBg = Color(0xFFFAF5EB)
+val LightSunkenBg = Color(0xFFE4D8BE)
+val LightParchment = Color(0xFFEDE2C6)
+val LightTextPrimary = Color(0xFF2A2518)
+val LightTextSecondary = Color(0xFF52493A)
+val LightTextMuted = Color(0x7A2A2518) // rgba(42,37,24,0.48)
+val LightAccentForest = Color(0xFF4A6020)
+val LightAccentForestDark = Color(0xFF364416)
+val LightAccentForestLight = Color(0xFF7E9A44)
+val LightAccentIndigo = Color(0xFF272040)
+val LightGold = Color(0xFFAE8A4A)
+val LightGoldLight = Color(0xFFCAA666)
+val LightGoldDim = Color(0x2EAE8A4A) // rgba(174,138,74,0.18)
+val LightDangerRed = Color(0xFF8B2E2E)
+val LightDivider = Color(0x242A2518) // rgba(42,37,24,0.14)
+val LightDividerSoft = Color(0x122A2518) // rgba(42,37,24,0.07)
+val LightWaxSeal = Color(0xFF2E4A12)
+val LightWaxSealDeep = Color(0xFF1C3008)
+val LightWaxSealGlow = Color(0xFF537A22)
+
+// --- Dark Theme Colors ---
+val DarkBg = Color(0xFF181510)
+val DarkBgAlt = Color(0xFF201C15)
+val DarkCardBg = Color(0xFF26201A)
+val DarkSunkenBg = Color(0xFF131009)
+val DarkParchment = Color(0xFF2C2519)
+val DarkTextPrimary = Color(0xFFF0E6CC)
+val DarkTextSecondary = Color(0xFFC8BAA0)
+val DarkTextMuted = Color(0x8CF0E6CC) // rgba(240,230,204,0.55)
+val DarkAccentForest = Color(0xFF8FA05C)
+val DarkAccentIndigo = Color(0xFFB8B0DC)
+val DarkGold = Color(0xFFD4B98A)
+val DarkDangerRed = Color(0xFFD48080)
+val DarkWaxSeal = Color(0xFFA03838)
+val DarkWaxSealDeep = Color(0xFF722525)
+val DarkWaxSealGlow = Color(0xFFC84848)

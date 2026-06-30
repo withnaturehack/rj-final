@@ -1,0 +1,6 @@
+{
+  "name": "Romeo & Juliet",
+  "description": "An invite-only, letter-themed matchmaking app with wax seals, envelopes, and live matches guided by Juliet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
